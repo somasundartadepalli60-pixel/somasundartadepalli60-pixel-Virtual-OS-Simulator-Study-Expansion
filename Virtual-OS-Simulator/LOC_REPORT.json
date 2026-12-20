@@ -1,0 +1,122 @@
+{
+  "status": "Expansion checkpoint; target not met",
+  "application_loc": 1541,
+  "target_application_loc": 5000,
+  "remaining_application_loc": 3459,
+  "normalized_application_lines": 1460,
+  "total_source_loc": 1745,
+  "categories": {
+    "application": 1541,
+    "tests": 204
+  },
+  "shared_workbench_application_loc": 1356,
+  "other_application_loc": 185,
+  "tests_passed": 5010,
+  "duplicate_percent_exact_six_line_windows": 0.0,
+  "duplication_method": "Exact redundant six consecutive normalized nonblank/non-comment-prefix line windows divided by normalized application lines, within this standalone project. No semantic clone detection. Shared modules are intentional copies across standalone archives.",
+  "counting_method": "Physical lines of Python, HTML, CSS and JavaScript application source; ordinary spacing and comments included; tests, tooling, JSON scenario data and documentation excluded.",
+  "consolidation": "Earlier repeated generated test functions remain consolidated as scenario data. All study variants delegate to the original engine; the reusable design, storage, HTTP and UI modules are bundled once in this standalone project.",
+  "visual_browser_verification": "Not performed; live HTTP workflow and JavaScript syntax checked.",
+  "per_file": {
+    "app.py": {
+      "category": "application",
+      "lines": 58,
+      "normalized_lines": 55
+    },
+    "engine.py": {
+      "category": "application",
+      "lines": 71,
+      "normalized_lines": 68
+    },
+    "static/app.js": {
+      "category": "application",
+      "lines": 15,
+      "normalized_lines": 15
+    },
+    "static/index.html": {
+      "category": "application",
+      "lines": 3,
+      "normalized_lines": 3
+    },
+    "static/study.css": {
+      "category": "application",
+      "lines": 106,
+      "normalized_lines": 106
+    },
+    "static/study.html": {
+      "category": "application",
+      "lines": 96,
+      "normalized_lines": 96
+    },
+    "static/study.js": {
+      "category": "application",
+      "lines": 381,
+      "normalized_lines": 381
+    },
+    "static/style.css": {
+      "category": "application",
+      "lines": 1,
+      "normalized_lines": 1
+    },
+    "studio_shared/__init__.py": {
+      "category": "application",
+      "lines": 1,
+      "normalized_lines": 1
+    },
+    "studio_shared/test_loader.py": {
+      "category": "tests",
+      "lines": 35,
+      "normalized_lines": 32
+    },
+    "study/__init__.py": {
+      "category": "application",
+      "lines": 1,
+      "normalized_lines": 1
+    },
+    "study/analysis.py": {
+      "category": "application",
+      "lines": 143,
+      "normalized_lines": 133
+    },
+    "study/design.py": {
+      "category": "application",
+      "lines": 180,
+      "normalized_lines": 167
+    },
+    "study/http.py": {
+      "category": "application",
+      "lines": 185,
+      "normalized_lines": 169
+    },
+    "study/mode.py": {
+      "category": "application",
+      "lines": 37,
+      "normalized_lines": 31
+    },
+    "study/store.py": {
+      "category": "application",
+      "lines": 125,
+      "normalized_lines": 110
+    },
+    "study/trace.py": {
+      "category": "application",
+      "lines": 102,
+      "normalized_lines": 92
+    },
+    "study_modes.py": {
+      "category": "application",
+      "lines": 36,
+      "normalized_lines": 31
+    },
+    "tests/test_consolidated.py": {
+      "category": "tests",
+      "lines": 27,
+      "normalized_lines": 22
+    },
+    "tests/test_study.py": {
+      "category": "tests",
+      "lines": 142,
+      "normalized_lines": 129
+    }
+  }
+}
